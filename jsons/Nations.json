@@ -42,7 +42,7 @@
 		"leaderName": "Mevvy",
 		"adjective": ["Coastliner"],
 		"startBias": ["Coast"],
-		"personality": "personalityType",
+		"personality": "Alex",
 		"preferredVictoryType":"Scientific",
 
 		"startIntroPart1": ".",
