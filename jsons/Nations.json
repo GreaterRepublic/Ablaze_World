@@ -67,9 +67,9 @@
 		"neutralRejectingDemand": ".",
 		"hateRejectingDemand": ".",
 
-		"outerColor": [85, 85, 85],
-		"innerColor": [126, 192, 253],
-		"favoredReligion": "ReligionName",
+		"outerColor": [52, 194, 142],
+		"innerColor": [52, 175, 194],
+		"favoredReligion": "Islam",
 		"uniqueName": "UniqueName",
 		"uniques": ["Uniques Go Here"],
 		"cities": [
