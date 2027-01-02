@@ -2,7 +2,7 @@
      {
 		"name": "Victoria",
         "replaces": "Monument",
-		"uniqueTo": "The Coast",
+		"uniqueTo": "Coast",
 		"culture": 2,
 		"faith": 2,
 		"cost": 40,
