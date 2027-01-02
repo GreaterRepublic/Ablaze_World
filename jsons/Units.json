@@ -2,7 +2,7 @@
 	{
 		"name": "Sea Explorer",
 		"unitType": "Sword",
-		"uniqueTo": "Coast",
+		"uniqueTo": "The Coastliner",
 		"replaces": "Warrior",
 		"movement": 2,
 		"strength": 8,
