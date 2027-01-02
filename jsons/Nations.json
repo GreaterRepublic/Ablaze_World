@@ -32,9 +32,7 @@
 		"outerColor": [219, 135, 11],
 		"innerColor": [255, 243, 222],
 		"favoredReligion": "Islam",
-		"uniqueName": "UniqueName",
-		"uniques": ["Uniques Go Here"],
-		"cities": [
+		"uniqueName": "UniqueName",ww
 			"Capital",
 			"City1",
 			"City2",
@@ -82,4 +80,86 @@
 			}
 		]
 	},
+			{
+		"name": "Hexagonia",
+		"leaderName": "Hubert",
+		"adjective": ["Hexagonian"],
+		"startBias": ["Tundra"],
+		"personality": "Alex",
+		"preferredVictoryType":"Scientific",
+
+		"startIntroPart1": ".",
+		"startIntroPart2": ". Can you build a colony that stands the test of time?",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"introduction": ".",
+
+		"neutralHello": ".",
+		"hateHello": ".",
+
+		"denounced": ".",
+		"declaringFriendship": ".",
+		"tradeRequest": ".",
+
+		"neutralDenouncing": ".",
+		"hateDenouncing": ".",
+		
+		"acceptingDemand": ".",
+		"neutralRejectingDemand": ".",
+		"hateRejectingDemand": ".",
+
+		"outerColor": [219, 135, 11],
+		"innerColor": [255, 243, 222],
+		"favoredReligion": "Islam",
+		"uniqueName": "UniqueName",ww
+			"Capital",
+			"City1",
+			"City2",
+			"City3",
+			"City4",
+			"City5",
+			"City6",
+			"City7",
+			"City8",
+			"City9",
+			"City10",
+			"City11",
+			"City12",
+			"City13",
+			"City14",
+			"City15",
+			"City16",
+			"City17",
+			"City18",
+			"AndSoOn"
+		],
+		"spyNames": [
+			"Spy1",
+			"Spy2",
+			"Spy3",
+			"Spy4",
+			"Spy5",
+			"Spy6",
+			"Spy7",
+			"Spy8",
+			"Spy9",
+			"Spy10"
+		],
+		"civilopediaText": [
+			{
+				"text": "Title 1",
+				"header": 2,
+				"centered": true
+			},
+			{
+				"text": "Civilopedia Entry 1"
+			},
+			{
+				"separator": true
+			}
+		]
+	},
+
 ]
