@@ -33,7 +33,8 @@
 		"innerColor": [255, 243, 222],
 		"favoredReligion": "Islam",
 		"uniqueName": "Land and Water",
-		[   "Capital",
+		"cities": [
+			"Capital",
 			"City1",
 			"City2",
 			"City3",
@@ -114,7 +115,8 @@
 		"innerColor": [255, 243, 222],
 		"favoredReligion": "Islam",
 		"uniqueName": "Hexagon's Theory",
-		[	"Capital",
+		"cities": [
+			"Capital",
 			"City1",
 			"City2",
 			"City3",
