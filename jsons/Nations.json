@@ -33,7 +33,7 @@
 		"innerColor": [255, 245, 228],
 		"favoredReligion": "Islam",
 		"uniqueName": "Hexagon's Theory",
-		"uniques": ["+1 Production] from all [Science] buildings", 
+		"uniques": ["[+1 Production] from all [Science] buildings", 
 			        "[-1 Production] [in capital]"],
 		"cities": [
 			"Capital",
