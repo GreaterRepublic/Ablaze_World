@@ -1,86 +1,4 @@
 [
-		{
-		"name": "The Coastliner",
-		"leaderName": "Ishmael",
-		"adjective": ["Coastliner"],
-		"startBias": ["Coast"],
-		"personality": "Alex",
-		"preferredVictoryType":"Scientific",
-
-		"startIntroPart1": ".",
-		"startIntroPart2": ". Can you build a colony that stands the test of time?",
-
-		"declaringWar": ".",
-		"attacked": ".",
-		"defeated": ".",
-		"introduction": ".",
-
-		"neutralHello": ".",
-		"hateHello": ".",
-
-		"denounced": ".",
-		"declaringFriendship": ".",
-		"tradeRequest": ".",
-
-		"neutralDenouncing": ".",
-		"hateDenouncing": ".",
-		
-		"acceptingDemand": ".",
-		"neutralRejectingDemand": ".",
-		"hateRejectingDemand": ".",
-
-		"outerColor": [219, 135, 11],
-		"innerColor": [255, 243, 222],
-		"favoredReligion": "Islam",
-		"uniqueName": "Land and Water",
-		"cities": [
-			"Capital",
-			"City1",
-			"City2",
-			"City3",
-			"City4",
-			"City5",
-			"City6",
-			"City7",
-			"City8",
-			"City9",
-			"City10",
-			"City11",
-			"City12",
-			"City13",
-			"City14",
-			"City15",
-			"City16",
-			"City17",
-			"City18",
-			"AndSoOn"
-		],
-		"spyNames": [
-			"Spy1",
-			"Spy2",
-			"Spy3",
-			"Spy4",
-			"Spy5",
-			"Spy6",
-			"Spy7",
-			"Spy8",
-			"Spy9",
-			"Spy10"
-		],
-		"civilopediaText": [
-			{
-				"text": "Title 1",
-				"header": 2,
-				"centered": true
-			},
-			{
-				"text": "Civilopedia Entry 1"
-			},
-			{
-				"separator": true
-			}
-		]
-	},
 			{
 		"name": "Hexagonia",
 		"leaderName": "Hubert",
@@ -163,5 +81,86 @@
 			}
 		]
 	},
+	{
+		"name": "Starlight Enterprise",
+		"leaderName": "Skarlet",
+		"adjective": ["Stars"],
+		"startBias": ["Avoid [Coast]"],
+		"personality": "Alex",
+		"preferredVictoryType":"Scientific",
 
+		"startIntroPart1": ".",
+		"startIntroPart2": ". Can you build a colony that stands the test of time?",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"introduction": ".",
+
+		"neutralHello": ".",
+		"hateHello": ".",
+
+		"denounced": ".",
+		"declaringFriendship": ".",
+		"tradeRequest": ".",
+
+		"neutralDenouncing": ".",
+		"hateDenouncing": ".",
+		
+		"acceptingDemand": ".",
+		"neutralRejectingDemand": ".",
+		"hateRejectingDemand": ".",
+
+		"outerColor": [61, 79, 184],
+		"innerColor": [179, 202, 227],
+		"favoredReligion": "Islam",
+		"uniqueName": "Star and Earth itself",
+		"cities": [
+			"Capital",
+			"City1",
+			"City2",
+			"City3",
+			"City4",
+			"City5",
+			"City6",
+			"City7",
+			"City8",
+			"City9",
+			"City10",
+			"City11",
+			"City12",
+			"City13",
+			"City14",
+			"City15",
+			"City16",
+			"City17",
+			"City18",
+			"AndSoOn"
+		],
+		"spyNames": [
+			"Spy1",
+			"Spy2",
+			"Spy3",
+			"Spy4",
+			"Spy5",
+			"Spy6",
+			"Spy7",
+			"Spy8",
+			"Spy9",
+			"Spy10"
+		],
+		"civilopediaText": [
+			{
+				"text": "Title 1",
+				"header": 2,
+				"centered": true
+			},
+			{
+				"text": "Civilopedia Entry 1"
+			},
+			{
+				"separator": true
+			}
+		]
+	},
 ]
